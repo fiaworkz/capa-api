@@ -1,0 +1,6 @@
+@CAPA.Api_HostAddress = http://localhost:5105
+
+GET {{CAPA.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
